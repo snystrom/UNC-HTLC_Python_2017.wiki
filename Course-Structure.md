@@ -12,21 +12,22 @@
 
 
 
-## Week 2 - File IO & Loops
+## Week 2 - File IO, Loops 
 
 ### Tues:
 
     - Lists as a concept, string manipulation.
     - list * 2 prints list, list. How to multiply each value by 2? Loop!
     - We can populate lists with the contents of files and use for real-world things
-    - Example.
+    - Simple example, applying split(), rstrip(), append(), etc.
 
 ### Thurs: 
 
-    - More file things.
+    - More file things (reordering lines, splits, append(), etc with more complicated applications)
+    - Introduce Functions (Next week topic)
   
 
-## Week 3 - External libraries, how to do more advanced things with files.
+## Week 3 - Functions, Regex & Libraries
 
 ### Tues:
 
