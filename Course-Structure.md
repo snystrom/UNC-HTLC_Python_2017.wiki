@@ -1,5 +1,3 @@
-# Course Structure:
-
 ## Week 1:
 
 ### Tues:
