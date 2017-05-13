@@ -1,4 +1,4 @@
-Welcome to the UNC-HTLC_Python_2017 wiki!
+# Course Structure:
 
 ## Week 1:
 
