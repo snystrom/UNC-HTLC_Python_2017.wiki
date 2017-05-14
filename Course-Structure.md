@@ -24,12 +24,14 @@
 ### Thurs: 
 
  - More file things (reordering lines, splits, append(), etc with more complicated applications)
- - Introduce Functions (Next week topic)
+ - Introduce Functions
   
 
-## Week 3 - Functions, Regex & Libraries
+## Week 3 - DataFrames, external libraries, regex?
 
 ### Tues:
+ - Introduction to Pandas dataFrames. Use class example (chip-seq from previous class) to show how much easier it is 
+than manual file manipulation. **And cuts down on mistakes!**
 
 ### Thurs: 
 
