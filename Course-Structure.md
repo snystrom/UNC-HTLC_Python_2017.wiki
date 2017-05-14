@@ -10,8 +10,6 @@
  - Expand hello-world for user input, introduce datatypes, logic.
  - Briefly introduce Lists (the topic of next class)
 
-
-
 ## Week 2 - File IO, Loops 
 
 ### Tues:
@@ -27,13 +25,15 @@
  - Introduce Functions
   
 
-## Week 3 - DataFrames, external libraries, regex?
+## Week 3 - DataFrames, external libraries, plotting
 
 ### Tues:
  - Introduction to Pandas dataFrames. Use class example (chip-seq from previous class) to show how much easier it is 
 than manual file manipulation. **And cuts down on mistakes!**
+ - Continue to expand on fileIO skills to reformat data so it can be converted to a dataframe for working with
 
 ### Thurs: 
+ - Plotting functions & continuing to manipulate data
 
 ## Week 4 - 
 
